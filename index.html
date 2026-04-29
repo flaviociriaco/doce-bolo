@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doce Bolo – Bolos Artesanais</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#inicio" onclick="closeMobile()">Início</a>
+  <a href="#sobre" onclick="closeMobile()">Nossa História</a>
+  <a href="#bolos" onclick="closeMobile()">Bolos</a>
+  <a href="#depoimentos" onclick="closeMobile()">Avaliações</a>
+  <a href="#contato" onclick="closeMobile()">Contato</a>
+  <a href="https://wa.me/5511999999999" class="mobile-cta" onclick="closeMobile()">
+    <i class="fab fa-whatsapp"></i> Fazer Pedido
+  </a>
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#inicio" class="logo">
+    <div class="logo-icon">🎂</div>
+    <div class="logo-text">Doce <span>Bolo</span></div>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#sobre">Nossa História</a></li>
+    <li><a href="#bolos">Bolos</a></li>
+    <li><a href="#depoimentos">Avaliações</a></li>
+    <li><a href="#contato">Contato</a></li>
+    <li><a href="https://wa.me/5511999999999" class="nav-cta"><i class="fab fa-whatsapp"></i> Pedir Agora</a></li>
+  </ul>
+
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-tag">✦ Artesanal & Especial ✦</span>
+    <h1>Cada fatia é <em>amor</em><br>em forma de bolo</h1>
+    <p>Bolos recheados, decorados à mão e cheios de sabor para tornar cada momento ainda mais doce e inesquecível.</p>
+    <div class="hero-btns">
+      <a href="#bolos" class="btn-primary">Ver Nossos Bolos</a>
+      <a href="https://wa.me/5511999999999" class="btn-outline"><i class="fab fa-whatsapp"></i> Fazer Encomenda</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Descubra</span>
+    <i class="fas fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="about" id="sobre">
+  <div class="about-img-wrap">
+    <img
+      class="about-img"
+      src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=800&q=80"
+      alt="Confeiteira decorando um bolo"
+    />
+    <div class="about-badge">
+      <strong>10+</strong>
+      <span>anos de amor e dedicação</span>
+    </div>
+  </div>
+
+  <div class="about-text">
+    <span class="section-label">Nossa História</span>
+    <h2 class="section-title">Feito com <em>carinho</em>,<br>entregue com amor</h2>
+    <div class="divider"></div>
+    <p class="section-sub">
+      Nascemos da paixão por transformar ingredientes simples em memórias afetivas. Cada bolo sai da nossa cozinha com receitas cuidadosas, ingredientes selecionados e muito amor em cada etapa.
+    </p>
+    <div class="about-features">
+      <div class="feat-card">
+        <div class="feat-icon"><i class="fas fa-leaf"></i></div>
+        <div>
+          <h4>Ingredientes Frescos</h4>
+          <p>Selecionados diariamente para garantir o melhor sabor</p>
+        </div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon"><i class="fas fa-paint-brush"></i></div>
+        <div>
+          <h4>Decoração Artesanal</h4>
+          <p>Cada detalhe feito à mão com muito cuidado</p>
+        </div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon"><i class="fas fa-birthday-cake"></i></div>
+        <div>
+          <h4>Personalizados</h4>
+          <p>Bolos únicos para cada ocasião especial</p>
+        </div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon"><i class="fas fa-truck"></i></div>
+        <div>
+          <h4>Entrega Segura</h4>
+          <p>Cuidado especial no transporte até você</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BOLOS -->
+<section class="menu-section" id="bolos">
+  <span class="section-label" style="color:var(--gold)">Nosso Cardápio</span>
+  <h2 class="section-title">Escolha o seu <em>favorito</em></h2>
+  <div class="divider"></div>
+  <p class="section-sub">Do clássico ao criativo, temos o bolo perfeito para cada momento</p>
+
+  <div class="category-tabs" style="margin-top:2rem">
+    <button class="tab-btn active">Todos</button>
+    <button class="tab-btn">Clássicos</button>
+    <button class="tab-btn">Casamento</button>
+    <button class="tab-btn">Aniversário</button>
+    <button class="tab-btn">Dieta</button>
+  </div>
+
+  <div class="products-grid">
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=80" alt="Bolo de Chocolate"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Clássico</div>
+        <div class="product-name">Bolo de Chocolate Belga</div>
+        <div class="product-desc">Massa fofinha, recheio de ganache e cobertura de chocolate meio amargo</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 89,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Bolo de Chocolate Belga 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600&q=80" alt="Bolo Red Velvet"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Especial</div>
+        <div class="product-name">Red Velvet com Cream Cheese</div>
+        <div class="product-desc">O clássico americano com recheio e cobertura de cream cheese artesanal</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 99,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Red Velvet 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1621303837174-89787a7d4729?w=600&q=80" alt="Bolo Decorado"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Casamento</div>
+        <div class="product-name">Bolo Nupcial Elegante</div>
+        <div class="product-desc">Decoração delicada em pasta americana com flores naturais e detalhes dourados</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 250,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Bolo Nupcial 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?w=600&q=80" alt="Bolo de Morango"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Fruta</div>
+        <div class="product-name">Morango com Chantilly</div>
+        <div class="product-desc">Pão de ló aerado com morangos frescos e chantilly artesanal levíssimo</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 79,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Bolo de Morango 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1599785209707-a456fc1337bb?w=600&q=80" alt="Bolo Aniversário"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Aniversário</div>
+        <div class="product-name">Festa Colorida Kids</div>
+        <div class="product-desc">Recheio de brigadeiro branco, confetes coloridos e decoração temática</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 110,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Bolo Kids 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div style="overflow:hidden">
+        <img class="product-img" src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=600&q=80" alt="Cheesecake"/>
+      </div>
+      <div class="product-info">
+        <div class="product-tag">Dieta</div>
+        <div class="product-name">Cheesecake de Frutas Vermelhas</div>
+        <div class="product-desc">Versão fit com adoçante natural, base de aveia e cobertura de frutas frescas</div>
+        <div class="product-footer">
+          <div class="product-price"><small>a partir de</small><br>R$ 75,00</div>
+          <button class="btn-cart" onclick="window.open('https://wa.me/5511999999999?text=Olá! Quero encomendar o Cheesecake 🎂')"><i class="fab fa-whatsapp"></i> Pedir</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="testimonials" id="depoimentos">
+  <span class="section-label">Clientes Felizes</span>
+  <h2 class="section-title">O que dizem sobre <em>nós</em></h2>
+  <div class="divider"></div>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"O bolo de casamento foi simplesmente perfeito. Todos os convidados pediram o contato da confeitaria. Sabor e apresentação impecáveis!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">A</div>
+        <div>
+          <div class="reviewer-name">Ana Paula</div>
+          <div class="reviewer-date">Casamento – março 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"Fiz o bolo de aniversário da minha filha aqui e ela amou! A decoração ficou exatamente como pedimos. Super recomendo!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">M</div>
+        <div>
+          <div class="reviewer-name">Marcos </div>
+          <div class="reviewer-date">Aniversário infantil – jan 2025</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">"O bolo de chocolate belga é o melhor que já comi na vida! Massa úmida, recheio generoso e entrega super cuidadosa. Voltarei sempre!"</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">C</div>
+        <div>
+          <div class="reviewer-name">Carla </div>
+          <div class="reviewer-date">Cliente fiel desde 2022</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+  <h2>Pronto para encomendar<br>o seu <em>bolo especial?</em></h2>
+  <p>Fale conosco pelo WhatsApp e garanta a data do seu evento. Atendemos encomendas com antecedência.</p>
+  <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer uma encomenda 🎂" class="btn-primary" style="font-size:1rem; padding:16px 44px;">
+    <i class="fab fa-whatsapp"></i> &nbsp;Chamar no WhatsApp
+  </a>
+</section>
+
+<!-- FOOTER -->
+<footer id="contato">
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+      <span class="logo-text" style="font-family:'Playfair Display',serif; color:var(--cream)">
+        Doce <span style="color:var(--gold); font-style:italic">Bolo</span>
+      </span>
+      <p>Bolos artesanais feitos com amor desde 2014. Cada criação é única e pensada para tornar seu momento ainda mais especial.</p>
+      <div class="social-links">
+        <a href="#" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="social-btn" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/5511999999999" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Menu</h4>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#sobre">Nossa História</a></li>
+        <li><a href="#bolos">Bolos</a></li>
+        <li><a href="#depoimentos">Avaliações</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Especialidades</h4>
+      <ul>
+        <li><a href="#">Bolos de Casamento</a></li>
+        <li><a href="#">Aniversário Infantil</a></li>
+        <li><a href="#">Bolos Fit / Diet</a></li>
+        <li><a href="#">Bolos Personalizados</a></li>
+        <li><a href="#">Tortas e Cheesecakes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contato</h4>
+      <div class="contact-item">
+        <i class="fab fa-whatsapp"></i>
+        <span>(11) 99999-9999</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-phone"></i>
+        <span>(11) 3333-4444</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span>contato@docebolo.com.br</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span>Praça Getulio Vargas, Centro<br>Guarulhos – SP, 07000-000</span>
+      </div>
+      <div class="contact-item">
+        <i class="fas fa-clock"></i>
+        <span>Seg–Sáb: 8h às 19h<br>Dom: 9h às 14h</span>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Doce Bolo. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="whatsapp-float">
+  <div class="whatsapp-tooltip">Fazer encomenda 🎂</div>
+  <a href="https://wa.me/5511999999999?text=Olá! Gostaria de fazer uma encomenda 🎂"
+     class="whatsapp-btn"
+     target="_blank"
+     rel="noopener"
+     aria-label="Falar pelo WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
